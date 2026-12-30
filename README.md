@@ -1,8 +1,8 @@
-# Hi 👋, I'm Saif Ali
+# Saif Ali | Codeswithsaif
 
-### Codeswithsaif | Frontend Developer & Shopify Developer
+### Frontend Developer & Shopify Developer
 
-I am Saif Ali, a Frontend Developer and Shopify Developer passionate about building modern, responsive, and user-friendly websites.
+I am **Saif Ali**, a **Frontend Developer and Shopify Developer** with 1 year of experience in Shopify development. I specialize in building modern, responsive, and user-friendly websites using **HTML, CSS, JavaScript, React.js, and Bootstrap**. I also have hands-on experience with **Shopify Liquid, Shopify Theme Customization, and Shopify Store Development**. I am passionate about learning new technologies and creating effective web solutions.
 
 ### 🚀 About Me
 
@@ -23,7 +23,8 @@ I am Saif Ali, a Frontend Developer and Shopify Developer passionate about build
 ### 🔗 Connect With Me
 
 - **GitHub:** https://github.com/Codeswithsaif
-- **Profile:** Codeswithsaif
+- **Portfolio:** https://codeswithsaif.github.io/
+- **LinkedIn:** https://www.linkedin.com/in/saif-ali-034970117
 
 ---
 
@@ -58,7 +59,7 @@ src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif">
 ### 👀 Profile Views
 
 <p>
-  <img src="https://komarev.com/ghpvc/?username=codesaifali&color=blue" />
+  <img src="https://komarev.com/ghpvc/?username=Codeswithsaif&color=blue" />
 </p>
 
 ---
