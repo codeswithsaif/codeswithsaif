@@ -1,15 +1,33 @@
-<h1> Hi 👋, I'm Saif Ali</h1>
-<h3>🌐🧑🏻‍💻 Frontend Developer | Shopify Developer </h3>
+# Hi 👋, I'm Saif Ali
+
+### Codeswithsaif | Frontend Developer & Shopify Developer
+
+I am Saif Ali, a Frontend Developer and Shopify Developer passionate about building modern, responsive, and user-friendly websites.
+
+### 🚀 About Me
+
+- 💻 Shopify Developer with 1 year of experience.
+- 🌐 Skilled in HTML, CSS, JavaScript, React.js and Bootstrap.
+- 🛍️ Experienced in Shopify Theme Customization and Shopify Store Development.
+- 📚 Currently learning Full Stack Java Development.
+- 🤝 Open to collaborating on Web Development Projects.
+- 💬 Ask me about Frontend Development, Shopify Liquid and Shopify Theme Customization.
+
+### 🛠️ Technical Skills
+
+- **Frontend:** HTML5, CSS3, JavaScript, React.js, Bootstrap
+- **Shopify:** Shopify Liquid, Theme Customization, Store Development
+- **Backend:** Java, Spring Boot (Learning)
+- **Tools:** VS Code, Git, GitHub
+
+### 🔗 Connect With Me
+
+- **GitHub:** https://github.com/Codeswithsaif
+- **Profile:** Codeswithsaif
 
 ---
 
-### 🚀 About Me
-- 🔭 I’m currently learning **Full Stack Java Development**
-- 👯 I’m looking to collaborate on **Web Development Projects**
-- 🤝 I’m looking for help with **Backend & Real-world Projects**
-- 💬 Ask me about **HTML, CSS, JavaScript, React, Bootstrap, Shopify Theme Customization, Store Creation,**
-- 📫 Reach me at: **https://github.com/codeswithsaif**
-- 😄 Username: **codeswithsaif**
+⭐ Thanks for visiting my GitHub profile!
 
 ---
 <img align="right" alt="coding" width="350" 
@@ -24,6 +42,7 @@ src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif">
 #### ⚛️ Libraries & Frameworks
 <p>
   <img src="https://skillicons.dev/icons?i=react" />
+  <img src="https://skillicons.dev/icons?i=bootstrap" />
 </p>
 
 #### ☕ Backend Development
@@ -31,7 +50,7 @@ src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif">
   <img src="https://skillicons.dev/icons?i=java" />
 </p>
 
-#### 🗄️ Database Management
+#### 🗄️ Database
 <p>
   <img src="https://skillicons.dev/icons?i=mysql" />
 </p>
