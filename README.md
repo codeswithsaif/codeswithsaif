@@ -1,14 +1,13 @@
 <h1> Hi 👋, I'm Saif Ali</h1>
-<h3>🌐 Frontend Developer | 🚀 Java Full Stack Learner</h3>
+<h3>🌐🧑🏻‍💻 Frontend Developer | Shopify Developer </h3>
 
 ---
 
 ### 🚀 About Me
-
 - 🔭 I’m currently learning **Full Stack Java Development**
 - 👯 I’m looking to collaborate on **Web Development Projects**
 - 🤝 I’m looking for help with **Backend & Real-world Projects**
-- 💬 Ask me about **HTML, CSS, JavaScript, React**
+- 💬 Ask me about **HTML, CSS, JavaScript, React, Bootstrap, Shopify Theme Customization, Store Creation,**
 - 📫 Reach me at: **https://github.com/codeswithsaif**
 - 😄 Username: **codeswithsaif**
 
